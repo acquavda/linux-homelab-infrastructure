@@ -6,11 +6,11 @@ This project documents the development of a homelab built using Ubuntu and MacOS
 
 | Component | Technology |
 
-| Operating System | Ubuntu Linux |
-| Remote Administration | OpenSSH |
-| Private Networking | Tailscale |
-| Firewall | UFW |
-| Containerization | Docker |
+| Operating System | Ubuntu Linux | \
+| Remote Administration | OpenSSH | \
+| Private Networking | Tailscale | \
+| Firewall | UFW | \
+| Containerization | Docker | \
 | Container Management | Portainer |
 | Infrastructure Monitoring | Uptime Kuma |
 | Security Monitoring | Wazuh |
