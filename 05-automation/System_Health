@@ -1,0 +1,34 @@
+echo "SYSTEM HEALTH REPORT"
+echo  "======================="
+echo ""
+
+
+echo "[SYSTEM HEALTH REPORT]"
+echo "Hostname : $(hostname)"
+echo "Kernel   : $(uname -r)"
+echo ""
+
+
+echo "[Disk Usage]"
+df -h --total 
+echo''
+echo "[Memory Usage]"
+free -h | grep Mem
+echo''
+echo "[Top 5 CPU Processes]"
+ps -eo pid,user,comm,%cpu | sort -k4 -nr | head -n 6
+echo ''
+
+echo "[Top 5 Memory Processes]"
+\ps -eo pid,user,comm,%mem | sort -k4 -nr | head -n 6
+echo''
+
+echo "[System Uptime and Load]"
+uptime 
+echo "CPU Core: $(nproc)"
+echo""
+
+echo "Service Status"
+echo "[SSH]" $(systemctl is-active ssh)
+echo''
+echo "[TAILSCAILED]" $(systemctl is-active tailscaled)
