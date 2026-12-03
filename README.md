@@ -11,11 +11,11 @@ This project documents the development of a homelab built using Ubuntu and MacOS
 | Private Networking | Tailscale | \
 | Firewall | UFW | \
 | Containerization | Docker | \
-| Container Management | Portainer |
-| Infrastructure Monitoring | Uptime Kuma |
-| Security Monitoring | Wazuh |
-| Automation | Bash / Ansible |
-| Version Control | Git / GitHub |
+| Container Management | Portainer | \
+| Infrastructure Monitoring | Uptime Kuma | \
+| Security Monitoring | Wazuh | \
+| Automation | Bash / Ansible | \
+| Version Control | Git / GitHub | \
 
 ## Project Roadmap
 
