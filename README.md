@@ -15,7 +15,7 @@ This project documents the development of a homelab built using Ubuntu and MacOS
 | Infrastructure Monitoring | Uptime Kuma | \
 | Security Monitoring | Wazuh | \
 | Automation | Bash / Ansible | \
-| Version Control | Git / GitHub | \
+| Version Control | Git / GitHub | 
 
 ## Project Roadmap
 
